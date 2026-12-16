@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gas-v2-cache-v201'; // غيرت الرقم عشان يجبر المتصفح يحدث الكاش
+const CACHE_NAME = 'gas-v2-cache-v202'; // غيرت الرقم عشان يجبر المتصفح يحدث الكاش
 const ASSETS = [
   './', 
   './index.html',
